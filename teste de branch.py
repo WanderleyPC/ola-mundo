@@ -1,0 +1,1 @@
+print('Olá mundo, feliz e alegre')
